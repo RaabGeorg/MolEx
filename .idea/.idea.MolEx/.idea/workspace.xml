@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="c222881d-2a97-44d5-aba5-79ebdea765b5" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Materials/Skybox/Skybox01_2d_seams.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Materials/Skybox/Skybox01_2d_seams.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/CoachingCards/CoachingStep1.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/CoachingCards/CoachingStep1.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/Cancel.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/Cancel.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/Checkmark.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/Checkmark.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/Chevron.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/Chevron.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/Forward.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/Forward.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/IconAnchor.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/IconAnchor.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/IconBoundingBox.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/IconBoundingBox.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/IconPlanes.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/IconPlanes.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/Info.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/Info.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/Pause.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/Pause.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/Play.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/Play.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/RotateLeft.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/RotateLeft.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/RotateRight.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/RotateRight.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/ScrollDown.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/ScrollDown.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/ScrollLeft.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/ScrollLeft.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/ScrollRight.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/ScrollRight.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/ScrollUp.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/ScrollUp.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/Teleport.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/Teleport.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/Warning.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/Icons/Warning.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/CircleMask.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/CircleMask.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Circle_60x60_Horizontal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Circle_60x60_Horizontal.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Circle_60x60_Outline.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Circle_60x60_Outline.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Circle_60x60_Outline_4.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Circle_60x60_Outline_4.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Circle_60x60_Vertical.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Circle_60x60_Vertical.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Circle_Outline_2.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Circle_Outline_2.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/JoystickSegment.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/JoystickSegment.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Joystick_BG.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Joystick_BG.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Round_Radius_10.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Round_Radius_10.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Round_Radius_10_Bottom.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Round_Radius_10_Bottom.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Round_Radius_10_Outline.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Round_Radius_10_Outline.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Round_Radius_10_Top.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/Round_Radius_10_Top.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/TooltipCarret_4x.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Sprites/UI/TooltipCarret_4x.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/MRTemplateAssets/Tutorial/Images/Unity Logo.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/MRTemplateAssets/Tutorial/Images/Unity Logo.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Button - Circular BG.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Button - Circular BG.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Button - Rounded Highlight.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Button - Rounded Highlight.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Button - Rounded Radius - 4px.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Button - Rounded Radius - 4px.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Button - Rounded Square BG.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Button - Rounded Square BG.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Icon - Create.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Icon - Create.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Icon - Delete.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Icon - Delete.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Icon - Object - Arch.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Icon - Object - Arch.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Icon - Object - Cylinder.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Icon - Object - Cylinder.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Icon - Object - Debug Cube.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Icon - Object - Debug Cube.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Icon - Object - Pyramid.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Icon - Object - Pyramid.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Icon - Object - Rounded Cube.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Icon - Object - Rounded Cube.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Icon - Object - Torus.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Icon - Object - Torus.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Icon - Object - Wedge.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/AR Starter Assets/DemoAssets/Sprites/Icon - Object - Wedge.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Textures/AnchorGlowGradient.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Textures/AnchorGlowGradient.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Textures/Circle60x60Horizontal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Textures/Circle60x60Horizontal.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Textures/Pause.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Textures/Pause.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Textures/Play.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Textures/Play.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Textures/Round Radius 10.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Textures/Round Radius 10.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Textures/UIIconTeleport.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Textures/UIIconTeleport.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene/Lightmap-0_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene/Lightmap-0_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene/Lightmap-0_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene/Lightmap-0_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene/Lightmap-1_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene/Lightmap-1_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene/Lightmap-1_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene/Lightmap-1_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene/Lightmap-2_comp_dir.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene/Lightmap-2_comp_dir.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene/Lightmap-2_comp_light.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene/Lightmap-2_comp_light.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene/ReflectionProbe-0.exr.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene/ReflectionProbe-0.exr.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Sprites/Asset.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Sprites/Asset.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Sprites/Checkmark.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Sprites/Checkmark.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Sprites/Circle_60x60 Outline 4.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Sprites/Circle_60x60 Outline 4.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Sprites/Circle_60x60_Horizontal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Sprites/Circle_60x60_Horizontal.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Sprites/Forward.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Sprites/Forward.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Sprites/LegibilityMask.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Sprites/LegibilityMask.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Sprites/Round Radius 4 Outline.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Sprites/Round Radius 4 Outline.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Sprites/Round Radius 4.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoAssets/Sprites/Round Radius 4.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/XR/Settings/OpenXRPackageSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/XR/Settings/OpenXRPackageSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.learn.iet-framework/Settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.learn.iet-framework/Settings.json" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3O0z86E2raW8RveS3Hn2U4S05TY" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cidr.known.project.marker": "true"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c222881d-2a97-44d5-aba5-79ebdea765b5" name="Changes" comment="" />
+      <created>1798295110226</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798295110226</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="UnityProjectDiscoverer">
+    <option name="unityProject" value="true" />
+    <option name="unityProjectFolder" value="true" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.OperationCanceledException" breakIfHandledByOtherCode="false" displayValue="System.OperationCanceledException" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.Tasks.TaskCanceledException" breakIfHandledByOtherCode="false" displayValue="System.Threading.Tasks.TaskCanceledException" />
+          <option name="timeStamp" value="2" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
+          <option name="timeStamp" value="3" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
