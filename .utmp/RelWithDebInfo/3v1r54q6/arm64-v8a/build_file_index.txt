@@ -1,0 +1,2 @@
+C:\Users\Georg\Documents\Georg\FH\VR\MolEx\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\Georg\Documents\Georg\FH\VR\MolEx\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
